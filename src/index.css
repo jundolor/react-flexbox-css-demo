@@ -11,3 +11,108 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.outer-container{
+  display: flex;
+  padding: 20px;
+}
+
+.flex-column{
+  width: 800px;
+  height: 300px;
+  border: 1px black solid
+  
+}
+
+.code-column{
+  width:400px;
+  border: 1px blue solid;
+  color: white;
+  background-color: black;
+  padding: 10px;
+}
+
+code{
+  text-align: left;
+}
+
+.flex-container{
+  display: flex;
+}
+
+.direction-column{
+  flex-direction: column;
+}
+
+.direction-column-reverse{
+  flex-direction: column-reverse;
+}
+
+.direction-row{
+  flex-direction: row;
+}
+
+.direction-row-reverse{
+  flex-direction: row-reverse;
+}
+
+.justify-start{
+  justify-content: start;
+}
+
+.justify-center{
+  justify-content: center;
+}
+
+.justify-end{
+  justify-content: end;
+}
+
+.justify-space-around{
+  justify-content: space-around;
+}
+
+.justify-space-evenly{
+  justify-content: space-evenly;
+}
+
+.justify-space-between{
+  justify-content: space-between;
+}
+
+.align-start{
+  align-items: start;
+}
+
+.align-center{
+  align-items: center;
+}
+
+.align-end{
+  align-items: end;
+}
+
+section{
+  margin-bottom: 10px;
+}
+
+label{
+  display: block;
+}
+
+footer{
+  text-align: left;
+  padding: 20px;
+}
+
+@media(max-width:480px){
+  .outer-container{
+    display: block;
+  }
+  .flex-column{
+    width: auto;
+  }
+  .code-column{
+    width: auto;
+  }
+}
